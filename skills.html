@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Mariam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Mariam</a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link"><i class='bx bx-home-alt'></i> Home</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link"><i class='bx bx-user'></i> About</a></li>
+                    <li class="nav__item"><a href="skills.html" class="nav__link active-link"><i class='bx bx-code-alt'></i> Skills</a></li>
+                    <li class="nav__item"><a href="projects.html" class="nav__link"><i class='bx bx-briefcase-alt-2'></i> Projects</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link"><i class='bx bx-message-square-dots'></i> Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class='bx bx-x'></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class='bx bx-grid-alt'></i></div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="skills section" id="skills">
+            <h2 class="section__title">My Skillset</h2>
+            <span class="section__subtitle">Technical Expertise</span>
+            <div class="skills__container container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title">Frontend Development</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data"><i class='bx bxl-html5'></i><div><h3 class="skills__name">HTML5</h3><span class="skills__level">Expert</span></div></div>
+                            <div class="skills__data"><i class='bx bxl-css3'></i><div><h3 class="skills__name">CSS3</h3><span class="skills__level">Expert</span></div></div>
+                            <div class="skills__data"><i class='bx bxl-javascript'></i><div><h3 class="skills__name">JavaScript</h3><span class="skills__level">Expert</span></div></div>
+                        </div>
+                        <div class="skills__group">
+                            <div class="skills__data"><i class='bx bxl-react'></i><div><h3 class="skills__name">React</h3><span class="skills__level">Beginner</span></div></div>
+                            <div class="skills__data"><i class='bx bxl-tailwind-css' ></i><div><h3 class="skills__name">Tailwind</h3><span class="skills__level">Beginner</span></div></div>
+                            <div class="skills__data"><i class='bx bxl-typescript'></i><div><h3 class="skills__name">TypeScript</h3><span class="skills__level">Beginner</span></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--<div class="skills__content">
+                    <h3 class="skills__title">Backend & Tools</h3>
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data"><i class='bx bxl-nodejs' ></i><div><h3 class="skills__name">Node.js</h3><span class="skills__level">Intermediate</span></div></div>
+                            <div class="skills__data"><i class='bx bxl-firebase'></i><div><h3 class="skills__name">Firebase</h3><span class="skills__level">Beginner</span></div></div>
+                            <div class="skills__data"><i class='bx bxl-git' ></i><div><h3 class="skills__name">Git</h3><span class="skills__level">Beginner</span></div></div>
+                        </div>
+                        <div class="skills__group">
+                             <div class="skills__data"><i class='bx bxl-figma' ></i><div><h3 class="skills__name">Figma</h3><span class="skills__level">Beginner</span></div></div>
+                             <div class="skills__data"><i class='bx bxl-docker'></i><div><h3 class="skills__name">Docker</h3><span class="skills__level">Beginner</span></div></div>
+                             <div class="skills__data"><i class='bx bxl-graphql'></i><div><h3 class="skills__name">GraphQL</h3><span class="skills__level">Beginner</span></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>-->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Mariam</h1>
+                    <span class="footer__subtitle">Web Developer</span>
+                </div>
+                <ul class="footer__links">
+                    <li><a href="skills.html" class="footer__link">Skills</a></li>
+                    <li><a href="projects.html" class="footer__link">Projects</a></li>
+                    <li><a href="contact.html" class="footer__link">Contact</a></li>
+                </ul>
+                <div class="footer__socials">
+                    <a href="https://github.com/biomas-web Developer" target="_blank" class="footer__social"><i class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/" target="_blank" class="footer__social"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://twitter.com/" target="_blank" class="footer__social"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+            <p class="footer__copy">&#169; Busari Mariam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="scrollup" id="scroll-up"><i class='bx bx-up-arrow-alt scrollup__icon'></i></a>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Mariam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">Mariam</a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link"><i class='bx bx-home-alt'></i> Home</a></li>
+                    <li class="nav__item"><a href="about.html" class="nav__link"><i class='bx bx-user'></i> About</a></li>
+                    <li class="nav__item"><a href="skills.html" class="nav__link"><i class='bx bx-code-alt'></i> Skills</a></li>
+                    <li class="nav__item"><a href="projects.html" class="nav__link active-link"><i class='bx bx-briefcase-alt-2'></i> Projects</a></li>
+                    <li class="nav__item"><a href="contact.html" class="nav__link"><i class='bx bx-message-square-dots'></i> Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class='bx bx-x'></i></div>
+            </div>
+            <div class="nav__toggle" id="nav-toggle"><i class='bx bx-grid-alt'></i></div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="projects section" id="projects">
+            <h2 class="section__title">My Projects</h2>
+            <span class="section__subtitle">Recent Work</span>
+
+            <div class="projects__container container grid">
+                <div class="projects__content">
+                    <img src="pic.png" alt="Project Image" class="projects__img">
+                    <div class="projects__data">
+                        <h3 class="projects__title">Personal Porfolio</h3>
+                        <p class="projects__description">A responsive multi-page portfolio website built with HTML, CSS, and JavaScript, featuring animations, particle background, project showcase, services, and a contact form.</p>
+                        <a href="index.html" class="button button--flex button--small projects__button">
+                            Live Demo <i class='bx bx-link-external button__icon'></i>
+                        </a>
+                        <a href="#" class="button button--flex button--small projects__button">
+                            GitHub <i class='bx bxl-github button__icon'></i>
+                        </a>
+                    </div>
+                </div>                
+
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Mariam</h1>
+                    <span class="footer__subtitle">Web Developer</span>
+                </div>
+                <ul class="footer__links">
+                    <li><a href="skills.html" class="footer__link">Skills</a></li>
+                    <li><a href="projects.html" class="footer__link">Projects</a></li>
+                    <li><a href="contact.html" class="footer__link">Contact</a></li>
+                </ul>
+                <div class="footer__socials">
+                    <a href="https://github.com/biomas-meedey" target="_blank" class="footer__social"><i class='bx bxl-github'></i></a>
+                    <a href="https://linkedin.com/" target="_blank" class="footer__social"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://twitter.com/" target="_blank" class="footer__social"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+            <p class="footer__copy">&#169; Busari Mariam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#" class="scrollup" id="scroll-up"><i class='bx bx-up-arrow-alt scrollup__icon'></i></a>
+    <script src="script.js"></script>
+</body>
+</html>
